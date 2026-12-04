@@ -11,7 +11,7 @@ function Recept({ recept }: ReceptProps) {
       <p>Név: {recept.nev}</p>
       <p>Leírás: {recept.leiras}</p>
       <p>Kategória_id: {recept.kat_id}</p>
-      <p>Kép URL: {recept.kep_eleresi_ut}</p>
+      <img src={recept.kep_eleresi_ut} alt={recept.nev} />
     </div>
   );
 }

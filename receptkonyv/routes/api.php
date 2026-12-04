@@ -10,5 +10,6 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 Route::get('/receptek', [ReceptekController::class, 'index']);
+//Route::post('/receptek', [ReceptekController::class, 'store']);
 
 Route::get('/kategoriak', [KategoriakController::class, 'index']);

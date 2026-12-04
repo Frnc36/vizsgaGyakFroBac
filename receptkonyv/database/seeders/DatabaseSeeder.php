@@ -35,7 +35,7 @@ class DatabaseSeeder extends Seeder
         Receptek::factory()->create([
             'nev' => 'Rántott hús',
             'kat_id' => 1,
-            'kep_eleresi_ut' => "OwO",
+            'kep_eleresi_ut' => "https://production.streetkitchen-cdn.com/bekebeli-rantott-hus-1-qUPxNc.webp",
             'leiras' => 'rántott csirkemell filé XD'
         ]);
     }
