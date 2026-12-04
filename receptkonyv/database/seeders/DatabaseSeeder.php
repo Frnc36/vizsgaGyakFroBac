@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\Kategoriak;
+use App\Models\Receptek;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -23,24 +24,19 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
-        /* Kategoriak::factory()->createMany([
+        Kategoriak::factory()->createMany([
             ['nev' => 'főétel'],
             ['nev' => 'leves'],
             ['nev' => 'édesség'],
             ['nev' => 'saláta'],
-        ]); */
+        ]);
 
-        Kategoriak::factory()->create([
-            'nev' => 'főétel'
-        ]);
-        Kategoriak::factory()->create([
-            'nev' => 'leves'
-        ]);
-        Kategoriak::factory()->create([
-            'nev' => 'édesség'
-        ]);
-        Kategoriak::factory()->create([
-            'nev' => 'saláta'
+        //#[Fillable(['nev', 'kat_id', 'kep_eleresi_ut', 'leiras'])]
+        Receptek::factory()->create([
+            'nev' => 'Rántott hús',
+            'kat_id' => 1,
+            'kep_eleresi_ut' => "OwO",
+            'leiras' => 'rántott csirkemell filé XD'
         ]);
     }
 }
