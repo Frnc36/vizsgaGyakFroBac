@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-#[Fillable(['kategoria'])]
+#[Fillable(['nev'])]
 class Kategoriak extends Model
 {
     /** @use HasFactory<\Database\Factories\KategoriakFactory> */

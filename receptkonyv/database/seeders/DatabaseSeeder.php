@@ -24,16 +24,16 @@ class DatabaseSeeder extends Seeder
         ]);
 
         Kategoriak::factory()->create([
-            'kategoria' => 'főétel'
+            'nev' => 'főétel'
         ]);
         Kategoriak::factory()->create([
-            'kategoria' => 'leves'
+            'nev' => 'leves'
         ]);
         Kategoriak::factory()->create([
-            'kategoria' => 'édesség'
+            'nev' => 'édesség'
         ]);
         Kategoriak::factory()->create([
-            'kategoria' => 'saláta'
+            'nev' => 'saláta'
         ]);
     }
 }
