@@ -1,10 +1,8 @@
 import {
   createContext,
-  isValidElement,
   useContext,
   useEffect,
   useState,
-  useTransition,
   type ReactNode,
 } from "react";
 import type { ReceptType } from "../types/ReceptType";
@@ -64,4 +62,5 @@ export function useReceptContext() {
   if (context === undefined) {
     throw new Error("Csak a ReceptProvider-en belül használható");
   }
+  return context;
 }
