@@ -23,6 +23,13 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
+        /* Kategoriak::factory()->createMany([
+            ['nev' => 'főétel'],
+            ['nev' => 'leves'],
+            ['nev' => 'édesség'],
+            ['nev' => 'saláta'],
+        ]); */
+
         Kategoriak::factory()->create([
             'nev' => 'főétel'
         ]);
